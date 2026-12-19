@@ -7,10 +7,11 @@ I build cross-platform mobile & web apps with **React Native, React, TypeScript,
 ### 🧩 Projects
 
 - 🏈 **[sports-mcp](https://github.com/justinmstuart/sports-mcp)** — C# MCP server for live sports scores, schedules, and results from ESPN
-- 🖼️ **[image-mcp](https://github.com/justinmstuart/image-mcp)** — C# MCP server for AI image search via the Unsplash API
 - 📚 **[pdf-to-cbz-app](https://github.com/justinmstuart/pdf-to-cbz-app)** + **[pdf-to-cbz-api](https://github.com/justinmstuart/pdf-to-cbz-api)** — a Next.js/TypeScript frontend and Flask API that turn PDFs into comic-reader-friendly CBZ archives
+- 🖼️ **[image-mcp](https://github.com/justinmstuart/image-mcp)** — C# MCP server for AI image search via the Unsplash API
 - 🐍 **[python-utils](https://github.com/justinmstuart/python-utils)** — tested, linted utility scripts for everyday file and system tasks
 - 🐘 **[docker-compose-postgres](https://github.com/justinmstuart/docker-compose-postgres)** — one-command PostgreSQL dev environment (template repo)
+- 🍃 **[docker-compose-mongo-db](https://github.com/justinmstuart/docker-compose-mongo-db)** — one-command MongoDB dev environment (template repo)
 
 ### 🛠️ Toolbox
 
@@ -19,4 +20,5 @@ I build cross-platform mobile & web apps with **React Native, React, TypeScript,
 ### 📫 Find me
 
 - 📍 North Vancouver, BC
+- ✉️ [justin@justinstuart.org](mailto:justin@justinstuart.org)
 - 💼 [LinkedIn](https://www.linkedin.com/in/justinmstuart)
